@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Velaris — AI-native banking compliance</title>
-<meta name="description" content="Velaris turns a customer pack into a signed compliance memo. The AI sees masked tokens only. Your officers decide. Built in Oman.">
+<title>Velaris — AI compliance system for banks (AML, KYC, payment reviews)</title>
+<meta name="description" content="Velaris is an AI compliance system for banks, exchange houses and payment companies: KYC onboarding, sanctions screening and payment reviews, with signed, audit-ready memos. Built in Oman.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%23030614'/%3E%3Cpath d='M5 7l10 11L25 7' stroke='%235EEAD4' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M9 15l6 7 6-7' stroke='%238B7CFF' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -59,17 +59,23 @@ button{font-family:inherit;cursor:pointer}input,select{font-family:inherit}
 <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding-top: 56px; padding-bottom: 72px">
 <div style="flex: 1 1 520px; min-width: 0">
-<div class="kick">AI-native banking compliance</div>
-<h1 style="font-weight: 500; font-size: clamp(44px, 6.6vw, 88px); line-height: 1.04; letter-spacing: -.025em; margin: 22px 0 14px"><span class="grad">Trust</span>, computed.</h1>
-<div style="font-size: clamp(22px, 3vw, 40px); font-weight: 300; color: #A9B4CF; line-height: 1.2">Your data never leaves.</div>
-<p class="lead" style="max-width: 500px; margin-top: 26px; font-size: 18px">Velaris turns a customer pack into a signed compliance memo. The AI sees tokens. Your officers decide.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px">
+<div class="kick">AML · KYC · Transaction monitoring</div>
+<h1 style="font-weight: 600; font-size: clamp(38px, 5.2vw, 68px); line-height: 1.06; letter-spacing: -.025em; margin: 22px 0 16px">The <span class="grad">AI compliance system</span> for banks.</h1>
+<div style="font-size: clamp(19px, 2.2vw, 27px); font-weight: 300; color: #C9D2E8; line-height: 1.3">For banks, exchange houses and payment companies.</div>
+<p class="lead" style="max-width: 540px; margin-top: 22px; font-size: 18px">Velaris runs customer onboarding, sanctions screening and payment reviews, and produces the signed compliance memo. Fixed rules decide. The AI only sees masked data. Your officers sign.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px">
+<span class="pill" style="min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 500; border: 1px solid rgba(94,234,212,.45); color: #D7FBF4; background: rgba(94,234,212,.07)">Customer onboarding · KYC / EDD</span>
+<span class="pill" style="min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 500; border: 1px solid rgba(94,234,212,.45); color: #D7FBF4; background: rgba(94,234,212,.07)">Sanctions screening</span>
+<span class="pill" style="min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 500; border: 1px solid rgba(94,234,212,.45); color: #D7FBF4; background: rgba(94,234,212,.07)">Payment reviews · KYT</span>
+<span class="pill" style="min-height: 40px; padding: 0 16px; font-size: 14px; font-weight: 500; border: 1px solid rgba(94,234,212,.45); color: #D7FBF4; background: rgba(94,234,212,.07)">Audit-ready memos</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px">
 <a href="#contact" class="pill" style="background: linear-gradient(90deg, #2563EB, #22D3EE); color: #FFFFFF; box-shadow: 0 10px 40px rgba(34,211,238,.25)">Request a demo ↗</a>
 <a href="#screens" class="pill" style="border: 1px solid rgba(255,255,255,.35); color: #FFFFFF">See the product</a>
 </div>
 </div>
-<div class="fl" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
-<svg viewBox="0 0 520 520" style="width: 100%; max-width: 540px; height: auto" role="img" aria-label="Animated rings of data points orbiting the Velaris mark">
+<div style="flex: 1 1 460px; min-width: 0; position: relative">
+<svg viewBox="0 0 520 520" style="position: absolute; right: -90px; top: -110px; width: 420px; height: auto; opacity: .55" aria-hidden="true">
 <circle cx="260" cy="260" r="150" fill="rgba(37,99,235,.10)"/>
 <g class="r1"><circle cx="260" cy="260" r="236" fill="none" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 11" opacity=".55"/><circle cx="260" cy="260" r="222" fill="none" stroke="#5EEAD4" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.1 17" opacity=".5"/></g>
 <g class="r2"><ellipse cx="260" cy="260" rx="200" ry="120" fill="none" stroke="#8B7CFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 9" opacity=".7" transform="rotate(-28 260 260)"/><ellipse cx="260" cy="260" rx="186" ry="104" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 14" opacity=".55" transform="rotate(-28 260 260)"/></g>
@@ -77,6 +83,18 @@ button{font-family:inherit;cursor:pointer}input,select{font-family:inherit}
 <circle cx="260" cy="260" r="84" fill="#060B20" stroke="rgba(94,234,212,.5)" stroke-width="1.5"/>
 <path d="M222 232l38 42 38-42" stroke="#5EEAD4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M236 262l24 28 24-28" stroke="#8B7CFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
+<div class="fl" style="position: relative; border-radius: 18px; overflow: hidden; border: 1px solid rgba(96,165,250,.45); background: #0B1330; box-shadow: 0 30px 120px rgba(37,99,235,.45)">
+<div style="display: flex; align-items: center; gap: 7px; padding: 11px 14px">
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #2A3765"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #2A3765"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #2A3765"></span>
+<span class="mono" style="font-size: 11px; color: #A9B4CF; margin-left: 10px">velaris · onboarding case</span>
+</div>
+<img src="screen-onboarding-case.jpg" alt="Velaris onboarding case screen: due-diligence tier, screening result and three signatures" style="display: block; width: 100%; height: auto">
+</div>
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px">
+<span class="mono" style="font-size: 12px; padding: 9px 14px; border-radius: 10px; background: #0B1330; border: 1px solid rgba(252,211,77,.5); color: #FCD34D">TIER · ENHANCED DUE DILIGENCE</span>
+<span class="mono" style="font-size: 12px; padding: 9px 14px; border-radius: 10px; background: #0B1330; border: 1px solid rgba(94,234,212,.5); color: #5EEAD4">SCREENING · CLEAR</span>
+<span class="mono" style="font-size: 12px; padding: 9px 14px; border-radius: 10px; background: #0B1330; border: 1px solid rgba(139,124,255,.6); color: #B8AEFF">SIGNED · 3 OF 3</span>
+</div>
 </div>
 </div>
 <div class="center" style="padding-bottom: 36px"><span class="mono pu" style="font-size: 11px; letter-spacing: .4em; color: #A9B4CF">SCROLL</span><div style="width: 1px; height: 28px; background: #5EEAD4; margin-top: 10px"></div></div>
